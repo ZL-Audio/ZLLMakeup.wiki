@@ -1,0 +1,22 @@
+Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download it](https://github.com/ZL-Audio/ZLLMakeup/releases) and try it!
+
+# Usages
+
+- `Mode`: the mode of the plugin
+  - `Effect`: the plugin applies the gain compensation to main Input. If you turn the automation mode to `Write`, the plugin will write the gain compensation to the `Gain (dB)` envelope
+  - `Envelope`: the plugin reads the gain from the `Gain (dB)` envelope
+- `Measurement`: the loudness measurement of the plugin
+  - `RMS`: root-mean-square
+  - `K-RMS`: K-weight RMS (ITU BS.1770)
+- `Ceil`: whether try to limit the gain compensation such that the peak of the main input will not exceed 0 dB
+- `Strength (%)`: the percent of the gain compensation
+  - for example, if the gain compensation is 5 dB and the `Strength (%)` is 40, the actual gain will be 2 dB
+- `Bound (dB)`: the maximum absolute value of the gain compensation
+- `Segment (ms)`: the length of audio buffers
+  - generally, when the `Segment (ms)` is larger, the non-linearity becomes less obvious
+  - audio glitches happen when the `Segment (ms)` changes
+- `Window`: the length of the loudness calculation window (in the unit of `Segment (ms)`)
+  - generally, when the `Window` is larger, the gain compensation becomes more gentle
+  - audio glitches happen when the `Window` changes
+- `Lookahead (%)`: the percent of `Window` which is ahead of time
+  - audio glitches happen when the `Lookahead (%)` changes
