@@ -8,7 +8,7 @@ Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download i
 - `Measurement`: the loudness measurement of the plugin
   - `RMS`: root-mean-square
   - `K-RMS`: K-weight RMS (ITU BS.1770)
-- `Ceil`: whether try to limit the gain compensation such that the peak of the main input will not exceed 0 dB
+- `Accurate`: whether use integrated loudness to correct gain compensation
 - `Strength (%)`: the percent of the gain compensation
   - for example, if the gain compensation is 5 dB and the `Strength (%)` is 40, the actual gain will be 2 dB
 - `Bound (dB)`: the maximum absolute value of the gain compensation
