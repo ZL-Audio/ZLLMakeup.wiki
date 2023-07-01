@@ -16,7 +16,7 @@ Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download i
   - generally, when the `Segment (ms)` is larger, the non-linearity becomes less obvious
   - audio glitches happen when the `Segment (ms)` changes
 - `Window`: the length of the loudness calculation window (in the unit of `Segment (ms)`)
-  - generally, when the `Window` is larger, the gain compensation becomes more gentle
+  - generally, when the `Window` is larger, the gain compensation becomes more smooth
   - audio glitches happen when the `Window` changes
 - `Lookahead (%)`: the percent of `Window` which is ahead of time
   - audio glitches happen when the `Lookahead (%)` changes
