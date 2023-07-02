@@ -29,3 +29,19 @@ Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download i
 - `Lookahead (%)`: the percent of `Window` which is ahead of time
   - audio glitches may happen when the `Lookahead (%)` changes
   - when the `Lookahead (%)` is larger, the plugin has a larger latency
+
+# Design
+
+```mermaid
+flowchart LR
+
+A1(Main Input) --> B1(RMS/K-RMS Tracker)
+A2(Aux Input) --> B2(RMS/K-RMS Tracker)
+
+B1 --> C(Calculate Compensation)
+B2 --> C
+
+A1 --> D
+C --> D(Main Output)
+
+```
