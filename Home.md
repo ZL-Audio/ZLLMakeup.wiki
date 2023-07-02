@@ -10,6 +10,8 @@ Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download i
   - `K-RMS`: K-weight RMS (ITU BS.1770)
 - `Ceil`: whether try to limit the output peak level below 0dB
 - `Accurate`: whether use integrated loudness to correct gain compensation
+  - when the `Accurate` is on, the gain compensation becomes more accurate but less linear
+  - audio glitches may happen when the `Accurate` changes
 - `Strength (%)`: the percent of the gain compensation
   - for example, if the gain compensation is 5 dB and the `Strength (%)` is 40, the actual gain will be 2 dB
 - `Bound (dB)`: the maximum absolute value of the gain compensation
@@ -17,9 +19,13 @@ Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download i
   - generally, when the `Sensitivity` is smaller, the non-linearity becomes less obvious
 - `Segment (ms)`: the length of audio buffers
   - generally, when the `Segment (ms)` is larger, the non-linearity becomes less obvious
-  - audio glitches happen when the `Segment (ms)` changes
+  - generally, when the `Segment (ms)` is larger, the plugin responds slower
+  - when the `Segment (ms)` is larger, the plugin has a larger latency
+  - audio glitches may happen when the `Segment (ms)` changes
 - `Window`: the length of the loudness calculation window (in the unit of `Segment (ms)`)
   - generally, when the `Window` is larger, the gain compensation becomes more smooth
-  - audio glitches happen when the `Window` changes
+  - audio glitches may happen when the `Window` changes
+  - when the `Window` is larger and the `Lookahead (%)` is non-zero, the plugin has a larger latency
 - `Lookahead (%)`: the percent of `Window` which is ahead of time
-  - audio glitches happen when the `Lookahead (%)` changes
+  - audio glitches may happen when the `Lookahead (%)` changes
+  - when the `Lookahead (%)` is larger, the plugin has a larger latency
