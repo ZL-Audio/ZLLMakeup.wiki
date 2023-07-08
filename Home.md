@@ -12,6 +12,7 @@ Welcome to the ZLLMakeup wiki! If you have not downloaded ZLLMakeup, [download i
 - `Accurate`: whether use integrated loudness to correct gain compensation
   - when the `Accurate` is on, the gain compensation becomes more accurate but less linear
   - audio glitches may happen when the `Accurate` changes
+- `Side Out`: whether use the aux input as the main output
 - `Strength (%)`: the percent of the gain compensation
   - for example, if the gain compensation is 5 dB and the `Strength (%)` is 40, the actual gain will be 2 dB
 - `Bound (dB)`: the maximum absolute value of the gain compensation
